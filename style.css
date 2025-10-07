@@ -1,0 +1,64 @@
+/* Laptop (lg trở lên) */
+@media (min-width: 992px) {
+    #offcanvasMenu {
+        width: 250px !important;
+        /* Chiều rộng menu */
+        height: auto !important;
+        /* Không chiếm full height */
+        top: 60px;
+        /* Đẩy xuống dưới navbar */
+        left: 10px;
+        /* Cách lề trái */
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+}
+
+/* Mobile (dưới lg) giữ nguyên full height */
+@media (max-width: 991.98px) {
+    #offcanvasMenu {
+        width: 66.67% !important;
+        /* 2/3 màn hình */
+        height: 100% !important;
+        /* Full chiều cao */
+        top: 0;
+        /* Bám sát trên */
+        border-radius: 0;
+        /* Không bo góc */
+    }
+}
+
+/* Menu chiếm 4/6 màn hình (≈ 66.67%) */
+#offcanvasMenu {
+    width: 66.67% !important;
+}
+
+@media (max-width: 991.98px) {
+    #searchBox.collapse.show {
+        position: relative;
+        /* giữ vị trí trong flow của navbar */
+        width: 100%;
+        /* phủ ngang hết navbar */
+        z-index: 1050;
+
+    }
+}
+
+/* Carousel indicators thành chấm tròn */
+.carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    /* thành hình tròn */
+    background-color: #fff;
+    /* màu chấm */
+    opacity: 0.7;
+    margin: 0 4px;
+}
+
+.carousel-indicators .active {
+    background-color: #0d6efd;
+    /* màu chấm đang active */
+    opacity: 1;
+}
+
